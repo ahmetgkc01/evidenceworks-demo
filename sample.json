@@ -1,0 +1,8 @@
+{
+  "question": "What is the invoice payment deadline? Extract the amount and currency.",
+  "mode": "baseline",
+  "documents": [
+    {"id": "invoice-001", "title": "Synthetic invoice INV-001", "text": "SYNTHETIC DEMO DOCUMENT. Invoice INV-001. Supplier: Example Systems. Customer: Demo Research Ltd. Invoice amount: 2400 USD. Invoice payment deadline: 30 days after receipt. This invoice covers document processing implementation. No real transaction is represented."},
+    {"id": "policy-001", "title": "Synthetic retention policy", "text": "SYNTHETIC DEMO POLICY. Document retention: uploaded documents are retained for 90 days. Deletion requests are completed within 7 days. Access is limited to authorized reviewers. The retention policy does not set invoice payment terms."}
+  ]
+}
